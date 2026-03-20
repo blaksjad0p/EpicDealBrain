@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Epic Deal Brain</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      width: 340px;
+      min-height: 200px;
+      background: #0f172a;
+      color: #e2e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px 10px;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    header h1 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #e2e8f0;
+    }
+
+    header a {
+      font-size: 11px;
+      color: #60a5fa;
+      text-decoration: none;
+    }
+
+    header a:hover { text-decoration: underline; }
+
+    #watch-list { padding: 8px 0; }
+
+    .empty-state {
+      padding: 24px 16px;
+      text-align: center;
+      color: #475569;
+      line-height: 1.6;
+    }
+
+    .game-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 16px;
+      border-bottom: 1px solid #1e293b;
+      gap: 8px;
+    }
+
+    .game-row:last-child { border-bottom: none; }
+
+    .game-info { flex: 1; min-width: 0; }
+
+    .game-title {
+      font-weight: 600;
+      color: #e2e8f0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-size: 13px;
+    }
+
+    .game-meta {
+      font-size: 11px;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .game-score {
+      font-size: 18px;
+      font-weight: 800;
+      min-width: 36px;
+      text-align: center;
+    }
+
+    .btn-remove {
+      background: none;
+      border: none;
+      color: #475569;
+      cursor: pointer;
+      font-size: 16px;
+      padding: 4px;
+      border-radius: 4px;
+      transition: color 0.15s;
+      line-height: 1;
+    }
+
+    .btn-remove:hover { color: #ef4444; }
+    .btn-remove:focus-visible { outline: 2px solid #3b82f6; }
+
+    .owned-tag {
+      font-size: 10px;
+      font-weight: 700;
+      color: #34d399;
+      background: #064e3b33;
+      border-radius: 4px;
+      padding: 1px 5px;
+      margin-left: 4px;
+    }
+
+    footer {
+      padding: 10px 16px;
+      border-top: 1px solid #1e293b;
+      text-align: right;
+    }
+
+    footer a {
+      font-size: 11px;
+      color: #475569;
+      text-decoration: none;
+    }
+
+    footer a:hover { color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🧠 Epic Deal Brain</h1>
+    <a href="#" id="options-link">Settings</a>
+  </header>
+
+  <div id="watch-list">
+    <div class="empty-state" id="empty-msg">
+      No watched games yet.<br />
+      Visit an Epic game page and click <strong>Watch</strong>.
+    </div>
+  </div>
+
+  <footer>
+    <a href="https://github.com/your-repo/epic-deal-brain" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+
+  <script src="../../dist/popup.js"></script>
+</body>
+</html>

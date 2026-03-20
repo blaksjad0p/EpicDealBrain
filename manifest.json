@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Epic Deal Brain",
+  "version": "1.0.0",
+  "description": "A buyer-decision engine for Epic Games Store. Score, recommendation, and plain-language reasons — so you know whether to buy now or wait.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://store.epicgames.com/*"],
+  "background": {
+    "service_worker": "dist/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://store.epicgames.com/*"],
+      "js": ["dist/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Epic Deal Brain"
+  },
+  "options_page": "src/options/index.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
